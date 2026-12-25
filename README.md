@@ -2,7 +2,9 @@
 
 An interactive simulator of a global smart city power grid. Six regions share one network of solar, wind, hydro and nuclear power. You decide how much each region gets, and the grid responds straight away.
 
-![Sunline dashboard](docs/screenshot.png)
+**[Open the live site](https://ibahaaaldin.github.io/Sunline/)**
+
+[![The Sunline dashboard: four metric cards above a world map showing daylight and power moving between regions](docs/screenshot.png)](https://ibahaaaldin.github.io/Sunline/)
 
 No login, no backend and no API keys. Everything runs in the browser, and all data is simulated.
 
@@ -19,6 +21,8 @@ No login, no backend and no API keys. Everything runs in the browser, and all da
 Needs Node 22 or newer.
 
 ```bash
+git clone https://github.com/IBahaaaldin/Sunline.git
+cd Sunline
 npm install
 npm run dev
 ```
@@ -33,7 +37,7 @@ npm run dev
 
 The build uses relative paths, so `dist/` works on any static host or sub-path.
 
-Every pull request is linted, tested and built. Pushing to `main` also deploys the site to GitHub Pages.
+Every pull request is linted, tested and built. Pushing to `main` also deploys the [live site](https://ibahaaaldin.github.io/Sunline/) with GitHub Pages.
 
 ## How it works
 

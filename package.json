@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Interactive global smart city and renewable energy grid simulator.",
+  "homepage": "https://ibahaaaldin.github.io/Sunline/",
+  "repository": "github:IBahaaaldin/Sunline",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
