@@ -33,6 +33,8 @@ npm run dev
 
 The build uses relative paths, so `dist/` works on any static host or sub-path.
 
+Every pull request is linted, tested and built. Pushing to `main` also deploys the site to GitHub Pages.
+
 ## How it works
 
 ```
